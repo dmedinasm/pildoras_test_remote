@@ -15,6 +15,6 @@ elif modo == "Celsius a Kelvin":
     resultado = valor + 273.15
     st.write(f"{valor} °C son {round(resultado, 2)} K")
 elif modo == "Kelvin a Celsius":
-    resultado = valor -273.15
+    resultado = valor - 273.15
     st.write(f"{valor} K son {round(resultado, 2)} °C")
 
