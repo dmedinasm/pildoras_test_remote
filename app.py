@@ -25,4 +25,4 @@ elif modo == "Kelvin a Celsius":
     st.success(f"**{round(resultado, 2)} °C**")
     st.caption(f"{valor} K convertidos a Celsius")
 
-st.caption("Made with Streamlit")
+st.caption("Hecho con Streamlit - Conversor de temperatura")
